@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#172036" />
+    <meta
+      name="description"
+      content="빠르게 번지고 사라지는 유행을 직접 체험하는 인터랙티브 시뮬레이션"
+    />
+    <title>유행 체험하기</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <main class="game" id="game">
+      <section class="screen intro-screen" id="intro-screen" aria-labelledby="game-title">
+        <div class="scene-background" aria-hidden="true"></div>
+        <div class="scene-shade" aria-hidden="true"></div>
+
+        <div class="intro-content">
+          <p class="eyebrow">A LITTLE TREND SIMULATOR</p>
+          <h1 class="game-title" id="game-title">유행 체험하기</h1>
+          <p class="intro-copy">반짝이는 유행의 한가운데로 들어가 볼까요?</p>
+          <button class="pixel-button start-button" id="start-button" type="button">
+            <span>시작</span>
+            <span class="button-arrow" aria-hidden="true">▶</span>
+          </button>
+          <p class="key-hint">CLICK TO START</p>
+        </div>
+        <p class="version-label">TREND SIMULATOR · 01</p>
+      </section>
+
+      <section class="screen character-screen" id="character-screen" aria-labelledby="character-title" hidden>
+        <div class="scene-background" aria-hidden="true"></div>
+        <div class="scene-shade" aria-hidden="true"></div>
+        <div class="character-content">
+          <p class="eyebrow">STEP 01 · YOUR STORY</p>
+          <h2 id="character-title">누구로 체험할까요?</h2>
+          <p class="character-copy">유행을 따라 걷게 될 캐릭터를 골라주세요.</p>
+          <div class="character-options" role="group" aria-label="캐릭터 선택">
+            <button class="character-card" type="button" data-character="나">
+              <span class="character-icon character-icon-person" aria-hidden="true">●</span>
+              <span class="character-name">나</span>
+              <span class="character-caption">평범한 하루의 시작</span>
+            </button>
+            <button class="character-card" type="button" data-character="친구">
+              <span class="character-icon character-icon-friend" aria-hidden="true">◆</span>
+              <span class="character-name">친구</span>
+              <span class="character-caption">유행에 빠른 친구</span>
+            </button>
+            <button class="character-card" type="button" data-character="외계인">
+              <span class="character-icon character-icon-alien" aria-hidden="true">✦</span>
+              <span class="character-name">외계인</span>
+              <span class="character-caption">처음 보는 지구의 유행</span>
+            </button>
+          </div>
+          <div class="character-actions">
+            <button class="text-button" id="back-button" type="button">← 처음으로</button>
+            <button class="pixel-button confirm-button" id="confirm-button" type="button" disabled>
+              <span>선택 완료</span>
+              <span class="button-arrow" aria-hidden="true">▶</span>
+            </button>
+          </div>
+          <p class="selection-note" id="selection-note" aria-live="polite">캐릭터를 선택해 주세요.</p>
+        </div>
+        <p class="version-label">TREND SIMULATOR · 02</p>
+      </section>
+    </main>
+  </body>
+</html>
