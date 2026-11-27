@@ -41,7 +41,7 @@ button { font: inherit; }
 .scene-background, .scene-shade { position: absolute; inset: 0; z-index: -2; }
 
 .scene-background {
-  background-image: url('../assets/bg-town-shops.png');
+  background-image: url('../assets/bg-town-shops.webp');
   background-position: center 54%;
   background-size: cover;
   transform: scale(1.015);
